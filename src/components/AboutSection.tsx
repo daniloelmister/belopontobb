@@ -8,23 +8,33 @@ export function AboutSection() {
   return (
     <section
       id="sobre"
-      className="border-t border-hairline bg-surface py-24 lg:py-32"
+      className="border-t border-hairline bg-atelier-warm-band py-24 lg:py-32"
     >
       <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
-        {/* Left Visual Column (inverted rhythm from Hero) */}
+        {/* Left Visual Column with Gradient Frame */}
         <motion.div
           initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-          className="lg:col-span-5"
+          className="relative lg:col-span-5"
         >
-          <div className="aspect-[4/5] overflow-hidden rounded-2xl border border-hairline bg-surface-muted">
-            <ResilientImage
-              src={ABOUT_MEDIA.image}
-              alt={ABOUT_MEDIA.alt}
-              className="h-full w-full object-cover object-center"
-            />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -inset-5 -z-10 rounded-full bg-photo-aura blur-2xl"
+          />
+          <div className="rounded-[1.25rem] bg-photo-highlight p-1.5 sm:p-2">
+            <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-surface-muted">
+              <ResilientImage
+                src={ABOUT_MEDIA.image}
+                alt={ABOUT_MEDIA.alt}
+                className="h-full w-full object-cover object-center"
+              />
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-stage/25 via-transparent to-transparent"
+              />
+            </div>
           </div>
         </motion.div>
 
@@ -45,7 +55,7 @@ export function AboutSection() {
           </h2>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-            No Belo Ponto Bordados, cada encomenda nasce da escolha cuidadosa das linhas, dos barrados em tecido e das rendas que compõem a peça. Atendemos no Jardim Colibri para entregar bordados nítidos, delicados ao toque e feitos para durar.
+            No Ateliê Marcia Faganello, cada encomenda nasce da escolha cuidadosa das linhas, dos barrados em tecido e das rendas que compõem a peça. Atendemos no Jardim Colibri para entregar bordados nítidos, delicados ao toque e feitos para durar.
           </p>
 
           <div className="mt-10 divide-y divide-hairline border-t border-b border-hairline">

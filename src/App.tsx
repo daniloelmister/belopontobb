@@ -13,7 +13,7 @@ import { ServicesGallerySection } from './components/ServicesGallerySection';
 export default function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen bg-canvas text-ink selection:bg-accent selection:text-on-accent">
+      <div className="min-h-screen bg-atelier-page text-ink selection:bg-accent selection:text-on-accent">
         <Header />
         <main>
           <HeroSection />

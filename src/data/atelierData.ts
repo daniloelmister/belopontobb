@@ -27,13 +27,13 @@ export interface GalleryWork {
 }
 
 export const BUSINESS_INFO = {
-  name: 'Belo Ponto Bordados',
+  name: 'Ateliê Marcia Faganello',
   address: 'R. 13 de Maio, 2295 - Jardim Colibri',
   phoneDisplay: '(44) 99850-4663',
   phoneRaw: '44998504663',
   whatsappNumber: '5544998504663',
   defaultWhatsappMessage:
-    'Olá! Gostaria de solicitar um orçamento de bordado personalizado no ateliê Belo Ponto Bordados.',
+    'Olá! Gostaria de solicitar um orçamento de bordado personalizado no Ateliê Marcia Faganello.',
 };
 
 export function buildWhatsappUrl(message: string = BUSINESS_INFO.defaultWhatsappMessage): string {

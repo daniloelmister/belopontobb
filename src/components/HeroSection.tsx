@@ -6,7 +6,7 @@ import { ResilientImage } from './ResilientImage';
 export function HeroSection() {
   const shouldReduceMotion = useReducedMotion();
   const whatsappUrl = buildWhatsappUrl(
-    'Olá! Gostaria de pedir um orçamento de bordado personalizado no Belo Ponto Bordados.',
+    'Olá! Gostaria de pedir um orçamento de bordado personalizado no Ateliê Marcia Faganello.',
   );
 
   return (
@@ -50,21 +50,31 @@ export function HeroSection() {
           </div>
         </motion.div>
 
-        {/* Dominant Visual Anchor */}
+        {/* Dominant Visual Anchor with Signature Gradient Highlight */}
         <motion.div
           initial={shouldReduceMotion ? false : { opacity: 0, scale: 0.985 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-          className="lg:col-span-7"
+          className="relative lg:col-span-7"
         >
-          <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl border border-hairline bg-surface-muted">
-            <ResilientImage
-              src={HERO_MEDIA.image}
-              alt={HERO_MEDIA.alt}
-              loading="eager"
-              fetchPriority="high"
-              className="h-full w-full object-cover object-center"
-            />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-photo-aura blur-2xl"
+          />
+          <div className="rounded-[1.25rem] bg-photo-highlight p-1.5 sm:p-2">
+            <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl bg-surface-muted">
+              <ResilientImage
+                src={HERO_MEDIA.image}
+                alt={HERO_MEDIA.alt}
+                loading="eager"
+                fetchPriority="high"
+                className="h-full w-full object-cover object-center"
+              />
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-stage/25 via-transparent to-accent/10"
+              />
+            </div>
           </div>
         </motion.div>
       </div>

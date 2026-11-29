@@ -1,17 +1,20 @@
 @import "tailwindcss";
 
 :root {
-  --bg-canvas: 210 40% 98%;
-  --bg-surface: 0 0% 100%;
-  --bg-surface-muted: 210 38% 95%;
-  --text-ink: 222 47% 11%;
-  --text-muted: 215 19% 35%;
-  --text-subtle: 215 16% 47%;
-  --border-hairline: 214 32% 89%;
+  --bg-canvas: 26 30% 94%;
+  --bg-surface: 28 35% 97%;
+  --bg-surface-muted: 335 28% 90%;
+  --bg-stage: 335 44% 16%;
+  --text-ink: 336 28% 14%;
+  --text-muted: 336 14% 34%;
+  --text-subtle: 336 10% 45%;
+  --text-on-stage: 28 40% 97%;
+  --text-on-stage-muted: 335 22% 84%;
+  --border-hairline: 335 20% 85%;
   --accent-primary: 335 78% 42%;
   --accent-primary-hover: 335 76% 34%;
-  --accent-soft: 335 75% 96%;
-  --accent-on-primary: 210 40% 98%;
+  --accent-soft: 335 65% 93%;
+  --accent-on-primary: 28 40% 98%;
   --status-error: 0 72% 45%;
   --status-success: 152 69% 31%;
 }
@@ -23,9 +26,12 @@
   --color-canvas: hsl(var(--bg-canvas));
   --color-surface: hsl(var(--bg-surface));
   --color-surface-muted: hsl(var(--bg-surface-muted));
+  --color-stage: hsl(var(--bg-stage));
   --color-ink: hsl(var(--text-ink));
   --color-muted: hsl(var(--text-muted));
   --color-subtle: hsl(var(--text-subtle));
+  --color-on-stage: hsl(var(--text-on-stage));
+  --color-on-stage-muted: hsl(var(--text-on-stage-muted));
   --color-hairline: hsl(var(--border-hairline));
   --color-accent: hsl(var(--accent-primary));
   --color-accent-hover: hsl(var(--accent-primary-hover));
@@ -63,6 +69,41 @@
     outline: 2px solid hsl(var(--accent-primary));
     outline-offset: 3px;
   }
+}
+
+.bg-atelier-page {
+  background:
+    radial-gradient(ellipse 80% 50% at 85% 6%, hsl(335 65% 88% / 0.65), transparent 65%),
+    radial-gradient(ellipse 65% 45% at 10% 35%, hsl(26 48% 89% / 0.75), transparent 60%),
+    linear-gradient(180deg, hsl(26 32% 94%) 0%, hsl(335 28% 93%) 52%, hsl(26 30% 94%) 100%);
+}
+
+.bg-atelier-warm-band {
+  background: linear-gradient(160deg, hsl(335 32% 91%) 0%, hsl(26 34% 94%) 55%, hsl(335 26% 92%) 100%);
+}
+
+.bg-photo-highlight {
+  background: linear-gradient(
+    135deg,
+    hsl(335 78% 42% / 0.85) 0%,
+    hsl(344 65% 58% / 0.55) 48%,
+    hsl(28 60% 78% / 0.85) 100%
+  );
+}
+
+.bg-photo-stage {
+  background:
+    radial-gradient(ellipse 70% 60% at 85% 15%, hsl(335 78% 42% / 0.35), transparent 65%),
+    linear-gradient(145deg, hsl(336 46% 14%) 0%, hsl(338 44% 20%) 52%, hsl(334 52% 25%) 100%);
+}
+
+.bg-photo-aura {
+  background: radial-gradient(
+    circle at center,
+    hsl(335 78% 42% / 0.24) 0%,
+    hsl(28 65% 78% / 0.22) 50%,
+    transparent 74%
+  );
 }
 
 @media (prefers-reduced-motion: reduce) {

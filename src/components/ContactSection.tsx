@@ -43,7 +43,7 @@ export function ContactSection() {
 
     setErrors({});
     const detailsPart = notes.trim() ? ` Detalhes: ${notes.trim()}` : '';
-    const message = `Olá! Meu nome é ${cleanName} (${phone.trim()}). Gostaria de um orçamento para ${service} no Belo Ponto Bordados.${detailsPart}`;
+    const message = `Olá! Meu nome é ${cleanName} (${phone.trim()}). Gostaria de um orçamento para ${service} no Ateliê Marcia Faganello.${detailsPart}`;
     const url = buildWhatsappUrl(message);
 
     setSubmittedUrl(url);
@@ -53,7 +53,7 @@ export function ContactSection() {
   return (
     <section
       id="contato"
-      className="border-t border-hairline bg-canvas py-24 lg:py-32"
+      className="border-t border-hairline py-24 lg:py-32"
     >
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-14 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
         {/* Left Column: Direct Address, Phone, Primary WhatsApp CTA */}
