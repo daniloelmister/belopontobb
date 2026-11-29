@@ -1,0 +1,6 @@
+{
+  "name": "Belo Ponto Bordados",
+  "description": "Ateliê de bordados personalizados, enxoval infantil, toalhas bordadas e panos de prato sob encomenda no Jardim Colibri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
